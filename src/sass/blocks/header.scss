@@ -1,0 +1,25 @@
+.header {
+  padding-top: 20px;
+  &__logo {
+    display: flex;
+    gap: 9px;
+    &-img {
+      width: 32px;
+      height: auto;
+    }
+  }
+  &__text {
+    display: block;
+  }
+  &__name {
+    font-size: 25px;
+  }
+  &__subtitle {
+    font-size: 7px;
+  }
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
