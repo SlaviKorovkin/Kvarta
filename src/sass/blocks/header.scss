@@ -3,23 +3,47 @@
   &__logo {
     display: flex;
     gap: 9px;
+    align-items: center;
     &-img {
-      width: 32px;
-      height: auto;
+      width: 44px;
+      height: 34px;
     }
   }
   &__text {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
   &__name {
-    font-size: 25px;
+    font-size: 28px;
+    font-weight: 650;
+    line-height: 1;
+    letter-spacing: -0.5px;
+    transform: translateY(-5px);
   }
   &__subtitle {
-    font-size: 7px;
+    font-size: 9px;
+    font-weight: 500;
+    line-height: 1.2;
   }
   &__inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
+  }
+  &__nav {
+    display: none;
+  }
+  &__actions {
+    display: flex;
+    gap: 20px;
+  }
+  &__search {
+    border: none;
+    background-color: transparent;
+  }
+  &__burger {
+    border: none;
+    background-color: transparent;
   }
 }

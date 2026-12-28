@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,31 +9,58 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
       rel="stylesheet"
     />
-    <title>Kvarta</title>
   </head>
   <body>
-    <main>
-      <header class="header">
-        <div class="container header__inner">
-          <a href="/index.html" class="header__logo">
-            <img src="/src/img/kv-mark.svg" alt="" class="header__logo-img" />
-            <p class="header__text">
-              <span class="header__name">кварта</span>
-              <span class="header__subtitle">агентство недвижимости</span>
-            </p>
-          </a>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="/index.html" class="header__logo">
+          <img src="/src/img/kv-mark.svg" alt="" class="header__logo-img" />
+          <p class="header__text">
+            <span class="header__name">кварта</span>
+            <span class="header__subtitle">агентство недвижимости</span>
+          </p>
+        </a>
 
-          <nav class="header__nav">
-            <ul class="header__nav-list">
-              <li class="header__nav-link"><a href="#">недвижимость</a></li>
-              <li class="header__nav-link"><a href="#">услуги</a></li>
-              <li class="header__nav-link"><a href="#">о нас</a></li>
-              <li class="header__nav-link"><a href="#">контакты</a></li>
-            </ul>
-          </nav>
+        <nav class="header__nav">
+          <ul class="header__nav-list">
+            <li>
+              <a href="#" class="header__nav-link">недвижимость</a>
+            </li>
+            <li>
+              <a href="#" class="header__nav-link">услуги</a>
+            </li>
+            <li>
+              <a href="#" class="header__nav-link">о нас</a>
+            </li>
+            <li>
+              <a href="#" class="header__nav-link">контакты</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <button class="header__search">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-search preview-icon"
+            >
+              <path d="m21 21-4.34-4.34" />
+              <circle cx="11" cy="11" r="8" />
+            </svg>
+          </button>
+          <button class="header__burger"><span></span><span></span></button>
         </div>
-      </header>
-    </main>
+      </div>
+    </header>
+    <main></main>
+    <footer class="footer"></footer>
 
     <script type="module" src="/src/js/main.js"></script>
   </body>
