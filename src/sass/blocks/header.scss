@@ -38,12 +38,27 @@
     display: flex;
     gap: 20px;
   }
-  &__search {
-    border: none;
-    background-color: transparent;
-  }
+  &__search,
   &__burger {
     border: none;
     background-color: transparent;
+    padding: 0;
+    color: inherit;
+  }
+  &__burger {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    row-gap: 6px;
+    span {
+      width: 24px;
+      height: 2px;
+      background-color: currentColor;
+
+      &:first-child {
+        height: 1px;
+      }
+    }
   }
 }
